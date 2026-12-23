@@ -14,11 +14,13 @@ A structured archive of my hands-on **Full-Stack Web Development** learning jour
 
 ## 📁 Repository Contents
 
-### 🌟 Featured UI Project
-| Project | Description | Folder |
-| :--- | :--- | :--- |
-| **Netflix Landing Page Clone** | Responsive streaming landing page UI built with HTML5 & CSS3 (Flexbox, Grid, hover effects) | [`Tutorial-53_Project-1/`](./Tutorial-53_Project-1) |
-| **Personal Portfolio (HTML)** | Early personal portfolio layout built using pure HTML5 | [`My_Portfolio.html`](./My_Portfolio.html) |
+### 🌟 Featured UI Projects
+| Project | Description | Folder | Live Demo |
+| :--- | :--- | :--- | :--- |
+| **Experienced Professional Portfolio (Figma UI)** | Clean personal portfolio UI for experienced professionals built with HTML5 & CSS3 | [`Figma Project_1/`](./Figma%20Project_1) | [Live Demo](https://gaurav2006-lgtm.github.io/Web-Development-Journey/Figma%20Project_1/) |
+| **Noble Finances Landing Page (Figma UI)** | Responsive financial and tax services landing page UI built with HTML5 & CSS3 | [`Figma Project_2/`](./Figma%20Project_2) | [Live Demo](https://gaurav2006-lgtm.github.io/Web-Development-Journey/Figma%20Project_2/) |
+| **Netflix Landing Page Clone** | Responsive streaming landing page UI built with HTML5 & CSS3 | [`Tutorial-53_Project-1/`](./Tutorial-53_Project-1) | [Live Demo](https://gaurav2006-lgtm.github.io/Web-Development-Journey/Tutorial-53_Project-1/) |
+| **Personal Portfolio (HTML)** | Early personal portfolio layout built using pure HTML5 | [`My_Portfolio.html`](./My_Portfolio.html) | [Live Demo](https://gaurav2006-lgtm.github.io/Web-Development-Journey/My_Portfolio.html) |
 
 ### 📚 Core Exercises & Practice
 - **HTML Foundations:** [`Tutorial 9.html`](./Tutorial%209.html), [`totorial10.html`](./totorial10.html), [`Tutorial_11.html`](./Tutorial_11.html), [`Tutorial_12_Exercise-1.html`](./Tutorial_12_Exercise-1.html), [`Tutorial_13.html`](./Tutorial_13.html)
